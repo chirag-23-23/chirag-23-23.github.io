@@ -10,19 +10,36 @@
 <style>
 :root{
   --bg:#f6f7f9;--ink:#14171c;--mute:#5b6472;--line:#dfe3e8;--acc:#2457ff;--acc-soft:color-mix(in srgb,#2457ff 10%,transparent);--panel:#eceff3;--card:#fff;--ok:#15803d;
+  --band-work:#eef2f7;--band-cert:#eef5f2;--band-skills:#f0eff8;--band-contact:#eef1f6;
+  --acc-work:#0f766e;--acc-work-soft:rgba(15,118,110,.10);
+  --acc-cert:#15803d;--acc-cert-soft:rgba(21,128,61,.10);
+  --acc-skills:#4f46e5;--acc-skills-soft:rgba(79,70,229,.10);
+  --acc-edu:#b45309;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light
 }
 @media (prefers-color-scheme:dark){
   :root:not([data-theme="light"]){
-    --bg:#0d1117;--ink:#e8ebf0;--mute:#9aa4b2;--line:#232a35;--acc:#6d96ff;--acc-soft:color-mix(in srgb,#6d96ff 14%,transparent);--panel:#151b24;--card:#121720;--ok:#4ade80;color-scheme:dark
+    --bg:#0d1117;--ink:#e8ebf0;--mute:#9aa4b2;--line:#232a35;--acc:#6d96ff;--acc-soft:color-mix(in srgb,#6d96ff 14%,transparent);--panel:#151b24;--card:#121720;--ok:#4ade80;
+    --band-work:#101820;--band-cert:#0e1714;--band-skills:#12121f;--band-contact:#10151f;
+    --acc-work:#2dd4bf;--acc-work-soft:rgba(45,212,191,.13);
+    --acc-cert:#4ade80;--acc-cert-soft:rgba(74,222,128,.13);
+    --acc-skills:#818cf8;--acc-skills-soft:rgba(129,140,248,.14);
+    --acc-edu:#fbbf24;
+    color-scheme:dark
   }
 }
 :root[data-theme="dark"]{
-  --bg:#0d1117;--ink:#e8ebf0;--mute:#9aa4b2;--line:#232a35;--acc:#6d96ff;--acc-soft:color-mix(in srgb,#6d96ff 14%,transparent);--panel:#151b24;--card:#121720;--ok:#4ade80;color-scheme:dark
+  --bg:#0d1117;--ink:#e8ebf0;--mute:#9aa4b2;--line:#232a35;--acc:#6d96ff;--acc-soft:color-mix(in srgb,#6d96ff 14%,transparent);--panel:#151b24;--card:#121720;--ok:#4ade80;
+  --band-work:#101820;--band-cert:#0e1714;--band-skills:#12121f;--band-contact:#10151f;
+  --acc-work:#2dd4bf;--acc-work-soft:rgba(45,212,191,.13);
+  --acc-cert:#4ade80;--acc-cert-soft:rgba(74,222,128,.13);
+  --acc-skills:#818cf8;--acc-skills-soft:rgba(129,140,248,.14);
+  --acc-edu:#fbbf24;
+  color-scheme:dark
 }
 *,*::before,*::after{box-sizing:inherit}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 72px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16.5px/1.65 "IBM Plex Sans",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:11}
 a{color:inherit}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:4px}
@@ -40,9 +57,21 @@ nav a:hover,nav a.on{color:var(--ink);border-color:var(--acc)}
 #theme{background:none;border:1px solid var(--line);color:var(--ink);width:34px;height:34px;border-radius:50%;cursor:pointer;font-size:15px;transition:border-color .2s,transform .2s}
 #theme:hover{border-color:var(--acc);transform:rotate(20deg)}
 
-/* Layout & Typography */
-main{max-width:1040px;margin:0 auto;padding:0 24px 88px}
-section{padding-top:88px}
+/* Layout & Alternating Bands */
+main{max-width:none;padding:0}
+section{max-width:1040px;margin:0 auto;padding:84px 24px;position:relative}
+section#top{padding-top:56px;padding-bottom:64px}
+section#work::before,
+section#certifications::before,
+section#skills::before,
+section#contact::before{
+  content:"";position:absolute;top:0;bottom:0;left:50%;width:100vw;transform:translateX(-50%);z-index:-1;border-top:1px solid var(--line)
+}
+section#work::before{background:var(--band-work)}
+section#certifications::before{background:var(--band-cert)}
+section#skills::before{background:var(--band-skills)}
+section#contact::before{background:var(--band-contact)}
+
 h1,h2,h3{font-family:"Bricolage Grotesque",sans-serif;line-height:1.15;margin:0}
 h1{font-size:clamp(36px,6vw,58px);font-weight:700;letter-spacing:-.025em}
 h2{font-size:30px;font-weight:700;margin-bottom:10px;letter-spacing:-.015em}
@@ -50,7 +79,7 @@ h2{font-size:30px;font-weight:700;margin-bottom:10px;letter-spacing:-.015em}
 h3{font-size:18.5px;font-weight:600}
 
 /* Hero */
-.hero{display:grid;grid-template-columns:1fr 236px;gap:42px;align-items:center;padding-top:56px;position:relative}
+.hero{display:grid;grid-template-columns:1fr 236px;gap:42px;align-items:center}
 .hero::before{content:"";position:absolute;inset:-40px -24px 0;background:radial-gradient(460px circle at var(--mx,28%) var(--my,22%),var(--acc-soft),transparent 70%);pointer-events:none}
 .hero>*{position:relative}
 .eyebrow{display:inline-flex;align-items:center;gap:8px;font:500 13px "IBM Plex Mono",monospace;color:var(--acc);background:var(--acc-soft);padding:5px 12px;border-radius:999px;margin-bottom:16px}
@@ -58,7 +87,7 @@ h3{font-size:18.5px;font-weight:600}
 .lead strong{color:var(--ink);font-weight:500}
 .me{width:100%;aspect-ratio:1;border-radius:50%;display:block;border:1px solid var(--line);background:var(--panel);padding:5px;transition:transform .4s ease,border-color .3s}
 .me:hover{transform:scale(1.03);border-color:var(--acc)}
-.me img{width:100%;height:100%;object-fit:cover;border-radius:50%;display:block}
+.me img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:50%;display:block}
 .btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
 .btn{font:500 14.5px "IBM Plex Sans",sans-serif;padding:10px 20px;border-radius:999px;border:1px solid var(--ink);background:var(--ink);color:var(--bg);cursor:pointer;text-decoration:none;transition:transform .2s,border-color .2s}
 .btn.alt{background:transparent;color:var(--ink);border-color:var(--line)}
@@ -86,12 +115,12 @@ h3{font-size:18.5px;font-weight:600}
 /* Expandable Experience Timeline */
 .tl{border-left:1px solid var(--line);margin-left:8px;max-width:780px}
 .job{position:relative;padding:0 0 22px 26px}
-.job::before{content:"";position:absolute;left:-5px;top:10px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--acc);transition:transform .25s,background .25s}
-.job:hover::before,.job.open::before{transform:scale(1.45);background:var(--acc)}
+.job::before{content:"";position:absolute;left:-5px;top:10px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:2px solid var(--acc-work);transition:transform .25s,background .25s}
+.job:hover::before,.job.open::before{transform:scale(1.45);background:var(--acc-work)}
 .job-btn{width:100%;text-align:left;background:none;border:0;padding:4px 0;color:inherit;font:inherit;cursor:pointer;display:flex;align-items:flex-start;justify-content:space-between;gap:14px}
 .job-btn .when{font:400 13.5px "IBM Plex Mono",monospace;color:var(--mute);margin:3px 0 0}
 .job-tog{font-size:18px;color:var(--mute);line-height:1.2;transition:transform .25s;flex-shrink:0}
-.job.open .job-tog{transform:rotate(45deg);color:var(--acc)}
+.job.open .job-tog{transform:rotate(45deg);color:var(--acc-work)}
 .job-summary{margin:6px 0 0;color:var(--ink)}
 .job-more{display:grid;grid-template-rows:0fr;transition:grid-template-rows .3s ease}
 .job.open .job-more{grid-template-rows:1fr}
@@ -154,9 +183,9 @@ svg text{font:500 9px "IBM Plex Sans",sans-serif;fill:var(--mute);text-anchor:mi
 /* Certifications Grid */
 .cert-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
 .cert-card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 20px;display:flex;flex-direction:column;gap:8px;transition:transform .22s ease,border-color .22s ease,box-shadow .25s ease}
-.cert-card:hover{transform:translateY(-3px);border-color:var(--acc);box-shadow:0 14px 28px -18px var(--acc)}
+.cert-card:hover{transform:translateY(-3px);border-color:var(--acc-cert);box-shadow:0 14px 28px -18px var(--acc-cert)}
 .cert-top{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.cert-issuer{font:500 12px "IBM Plex Mono",monospace;color:var(--acc);background:var(--acc-soft);padding:3px 9px;border-radius:6px}
+.cert-issuer{font:500 12px "IBM Plex Mono",monospace;color:var(--acc-cert);background:var(--acc-cert-soft);padding:3px 9px;border-radius:6px}
 .cert-date{font:400 12px "IBM Plex Mono",monospace;color:var(--mute)}
 .cert-card h3{font-size:17px;line-height:1.3;margin:2px 0 0}
 .cert-card p{font-size:14px;color:var(--mute);margin:0;line-height:1.5}
@@ -193,11 +222,12 @@ dialog#lb::backdrop{background:rgba(0,0,0,.82);backdrop-filter:blur(6px)}
 .sk dt{font-weight:600;padding-top:4px}
 .sk dd{margin:0;display:flex;flex-wrap:wrap;gap:8px}
 .sk-pill{font:400 13.5px "IBM Plex Sans",sans-serif;background:var(--card);border:1px solid var(--line);color:var(--mute);padding:4px 12px;border-radius:999px;cursor:pointer;transition:all .18s}
-.sk-pill:hover{border-color:var(--acc);color:var(--ink)}
-.sk-pill.active{background:var(--acc);border-color:var(--acc);color:#fff}
+.sk-pill:hover{border-color:var(--acc-skills);color:var(--ink)}
+.sk-pill.active{background:var(--acc-skills);border-color:var(--acc-skills);color:#fff}
 
 /* Education & Contact */
-.edu{max-width:780px}.edu p{margin:0 0 18px}
+.edu{max-width:780px}
+.edu p{margin:0 0 18px;border-left:3px solid var(--acc-edu);padding-left:16px}
 .edu small{display:block;color:var(--mute);font-size:14.5px;margin-top:2px}
 #mail{font-family:"Bricolage Grotesque",sans-serif;font-size:clamp(22px,5vw,32px);font-weight:500;background:none;border:0;color:var(--ink);padding:0;cursor:copy;border-bottom:2px solid var(--acc)}
 .links{display:flex;flex-wrap:wrap;gap:22px;margin-top:22px;font-weight:500}
@@ -240,7 +270,7 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
 <main>
 <section id="top" class="hero">
   <div>
-    <span class="eyebrow">ECE @ Thapar Institute · 2027</span>
+    <span class="eyebrow">ENC @ Thapar Institute · 2027</span>
     <h1>I build systems that sense, decide and report back.</h1>
     <p class="lead">Final-year <strong>Electronics &amp; Computer Engineering</strong> student working across low-power analog circuits, embedded sensing, computer vision pipelines, and data dashboards.</p>
     <div class="btns">
@@ -270,7 +300,7 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
   </div>
 
   <div class="facts">
-    <div><b>8.41</b><span>CGPA · B.Tech ECE</span></div>
+    <div><b>8.41</b><span>CGPA · B.Tech ENC</span></div>
     <div><b>&lt;10 µA</b><span>Coin-cell analog design</span></div>
     <div><b>1.68 s</b><span>Gate decision latency</span></div>
     <div><b>6+</b><span>Verified certifications</span></div>
@@ -279,35 +309,77 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
 
 <section id="work">
   <h2>Experience</h2>
-  <p class="sec-sub">Click any role to expand key technical work and outcomes.</p>
+  <p class="sec-sub">Click any role to expand key responsibilities and outcomes.</p>
   <div class="tl">
     <div class="job rv">
       <button class="job-btn" aria-expanded="false">
         <div>
-          <h3>Research &amp; Development Intern · Montra Electric Truck</h3>
-          <p class="when">Jun 2025 – Aug 2025 · Manesar, India</p>
+          <h3>RF Design Intern · Semiconductor Laboratory (SCL)</h3>
+          <p class="when">Jun 2026 – Jul 2026 · Mohali</p>
         </div>
         <span class="job-tog">+</span>
       </button>
-      <p class="job-summary">Designed and simulated an ultra-low-power analog temperature-alert circuit running on a 3 V coin cell.</p>
+      <p class="job-summary">Completed structured multi-condition verification checks under institutional quality standards.</p>
       <div class="job-more"><div><ul>
-        <li>Achieved under 10 µA average current using transistors, a TLC555 timer, and passive components with no microcontroller.</li>
-        <li>Simulated schematic behavior in NI Multisim and studied DFMEA and Standard Operating Procedures (SOPs).</li>
+        <li>Maintained auditable technical records and verification documentation aligned with institutional quality guidelines.</li>
       </ul></div></div>
     </div>
 
     <div class="job rv">
       <button class="job-btn" aria-expanded="false">
         <div>
-          <h3>Head of Finance &amp; Core Coordinator · SPICMACAY Society</h3>
-          <p class="when">2024 – 2026 · Thapar Institute, Patiala</p>
+          <h3>Operations &amp; Analytics Lead · GeoThermX (Early-Stage Venture)</h3>
+          <p class="when">Sept 2025 – Dec 2026</p>
         </div>
         <span class="job-tog">+</span>
       </button>
-      <p class="job-summary">Managed financial planning, budgeting, recruitment drives, and large-scale cultural event operations.</p>
+      <p class="job-summary">Coordinated outreach, follow-ups, and proposal tracking across 15–20 regional colleges and hotels.</p>
       <div class="job-more"><div><ul>
-        <li>Coordinated budgeting and logistics for the VIRASAT classical music and dance festival.</li>
-        <li>Led cross-functional volunteer teams across planning, outreach, and execution.</li>
+        <li>Kept operational trackers current across active regional college and hotel leads.</li>
+        <li>Reviewed longitudinal logs in Excel and Power BI to flag anomalies, diagnose process gaps, and support stakeholder reviews.</li>
+      </ul></div></div>
+    </div>
+
+    <div class="job rv">
+      <button class="job-btn" aria-expanded="false">
+        <div>
+          <h3>General Secretary · SPICMACAY Society, Thapar Institute</h3>
+          <p class="when">Dec 2025 – Dec 2026 · Patiala</p>
+        </div>
+        <span class="job-tog">+</span>
+      </button>
+      <p class="job-summary">Led a 25+ member cross-functional team to deliver Virasat (3-day festival, 500+ attendees) on schedule.</p>
+      <div class="job-more"><div><ul>
+        <li>Coordinated manpower availability, timelines, and execution SOPs across sub-teams.</li>
+      </ul></div></div>
+    </div>
+
+    <div class="job rv">
+      <button class="job-btn" aria-expanded="false">
+        <div>
+          <h3>R&amp;D Intern · Montra Electric Truck</h3>
+          <p class="when">Jun 2025 – Aug 2025 · Manesar</p>
+        </div>
+        <span class="job-tog">+</span>
+      </button>
+      <p class="job-summary">Performed BOM cost-variance reviews (~15% unit cost savings) and simulated a 3 V coin-cell temperature alert circuit.</p>
+      <div class="job-more"><div><ul>
+        <li>Studied DFMEA and Standard Operating Procedures (SOPs).</li>
+        <li>Simulated the &lt;10 µA temperature alert circuit in NI Multisim.</li>
+      </ul></div></div>
+    </div>
+
+    <div class="job rv">
+      <button class="job-btn" aria-expanded="false">
+        <div>
+          <h3>Head of Finance · SPICMACAY Society, Thapar Institute</h3>
+          <p class="when">Sept 2024 – Dec 2025 · Patiala</p>
+        </div>
+        <span class="job-tog">+</span>
+      </button>
+      <p class="job-summary">Reconciled purchase orders, invoices, and line items across a Rs. 2.5 Lakh annual budget (10+ events) with zero discrepancies.</p>
+      <div class="job-more"><div><ul>
+        <li>Conducted root-cause variance analyses in Excel and presented performance summaries in PowerPoint to faculty and leadership.</li>
       </ul></div></div>
     </div>
   </div>
@@ -362,7 +434,7 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
       </div>
       <span class="det">
         <h3>Smart parking and vehicle access system</h3>
-        <p>A low-cost campus access and parking platform (Capstone Group CPG 2026-51) linking two identical ESP32-CAM (OV2640) edge units over Wi-Fi to a central server running plate recognition, occupancy detection, a role-based Django web portal, and an Android app.</p>
+        <p>A low-cost campus access and parking platform linking two identical ESP32-CAM (OV2640) edge units over Wi-Fi to a central server running plate recognition, occupancy detection, a role-based Django web portal, and an Android app.</p>
         <p>An earlier iteration using a custom gate PCB, Raspberry Pi, and extra sensors suffered from heating and scalability issues during evaluation. Moving all heavy inference to the server let identical, low-power ESP32-CAM nodes (~₹4,900 base cost for two units) handle capture and upload cleanly while allowing new gates or zones to be added by replicating the same node.</p>
         <ul>
           <li><b>Gate verification:</b> YOLOv9-S plate detection + CCT OCR with regex validation for standard and BH-series Indian plates, returning four advisory statuses (<i>Authorized</i>, <i>Unauthorized</i>, <i>Expired</i>, <i>Needs review</i>) with a 0.80 auto-accept threshold.</li>
@@ -381,7 +453,7 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
     </button>
 
     <!-- 2. GEOTHERMAL -->
-    <button class="tile rv" data-t="hardware data" data-skills="esp32 python pandas sql sensors data logging">
+    <button class="tile rv" data-t="hardware data" data-skills="esp32 python pandas sql sensors data logging power bi excel">
       <div class="vis">
         <svg viewBox="0 0 200 150" aria-hidden="true">
           <rect class="fp" x="92" y="14" width="16" height="122" rx="3"/>
@@ -400,15 +472,18 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
         <p class="desc">Multi-depth subsurface temperature logging and heat-exchange monitoring node built for long-term thermal profiling.</p>
         <div class="pill-row">
           <span class="mini-pill">ESP32</span>
-          <span class="mini-pill">Sensors</span>
-          <span class="mini-pill">Python</span>
+          <span class="mini-pill">MAX31865 / PT100</span>
+          <span class="mini-pill">Power BI</span>
         </div>
         <span class="go">Read details <span class="arr">→</span></span>
       </div>
       <span class="det">
         <h3>Geothermal heating and cooling sensing system</h3>
-        <p>Subsurface thermal sensing setup collecting multi-depth temperature profiles for evaluating geothermal heat-exchange performance and seasonal drift.</p>
-        <p class="stack">ESP32, Temperature Sensors, Python (Pandas)</p>
+        <p>A subsurface thermal sensing and analytics pipeline built around an <b>ESP32</b> microcontroller, <b>MAX31865</b> RTD-to-digital converters, and <b>PT100</b> temperature probes to measure ground temperature across multiple depths over time.</p>
+        <p>Tracked 60+ days of longitudinal multi-depth field logs across <b>Excel</b>, <b>Power BI</b>, and <b>Python (Pandas)</b> to flag sensor anomalies, evaluate seasonal heat-exchange potential, and support commercial proposals for 15–20 regional colleges and hotels.</p>
+        <figure><img src="images/geothermal-setup.jpg" alt="GeoThermX multi-depth ESP32 and PT100 subsurface temperature sensing hardware setup." loading="lazy"><figcaption>Multi-depth subsurface temperature sensing setup using ESP32, MAX31865, and PT100 probes.</figcaption></figure>
+        <figure><img src="images/geothermal-dashboard.jpg" alt="Thermal profiling dashboard showing depth versus temperature trends over 60+ days." loading="lazy"><figcaption>Depth vs. temperature profiling and anomaly monitoring across 60+ days of field logs.</figcaption></figure>
+        <p class="stack">ESP32, MAX31865, PT100 Sensors, Python (Pandas), Power BI, Excel</p>
       </span>
     </button>
 
@@ -441,8 +516,10 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
       </div>
       <span class="det">
         <h3>NIFTY 50 market analytics dashboard</h3>
-        <p>Interactive analytics dashboard analyzing constituent price performance, rolling volatility, and sector weight trends across the NIFTY 50 index.</p>
-        <p class="stack">Python (Pandas), SQL, Power BI, Excel</p>
+        <p>An interactive market intelligence dashboard analyzing constituent stock performance, rolling volatility, returns, and sector-level trends across the NIFTY 50 index.</p>
+        <p>Built data-cleaning and aggregation pipelines in <b>Python (Pandas)</b> and <b>SQL</b> feeding interactive <b>Power BI</b> visuals (DAX &amp; Power Query) for quick side-by-side equity screening and variance analysis.</p>
+        <figure><img src="images/nifty-dashboard.jpg" alt="Power BI dashboard displaying NIFTY 50 equity performance, sector breakdown, and volatility metrics." loading="lazy"><figcaption>Interactive NIFTY 50 Power BI dashboard showing sector trends and constituent performance.</figcaption></figure>
+        <p class="stack">Python (Pandas), SQL (MySQL), Power BI (DAX, Power Query), Excel</p>
       </span>
     </button>
 
@@ -472,7 +549,9 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
       </div>
       <span class="det">
         <h3>Ultra-low-power temperature alert and battery monitor</h3>
-        <p>Designed and simulated during my R&amp;D internship at Montra Electric Truck (Manesar). Built around discrete transistors, a TLC555 timer, and passive components powered by a 3 V coin cell with under 10 µA average current draw.</p>
+        <p>Designed and simulated during my R&amp;D internship at <b>Montra Electric Truck</b> (Manesar). Built around discrete transistors, a <b>TLC555</b> timer, and passive components powered by a <b>3 V coin cell</b>—achieving <b>under 10 µA average current</b> with no microcontroller.</p>
+        <p>Validated threshold detection and low-current operation in <b>NI Multisim</b> alongside BOM cost-variance reviews (~15% unit cost savings) and DFMEA / SOP documentation studies.</p>
+        <figure><img src="images/temp-alert-schematic.jpg" alt="NI Multisim schematic of the ultra-low-power 3V coin-cell temperature alert and battery monitor circuit." loading="lazy"><figcaption>NI Multisim schematic of the TLC555 and discrete-transistor temperature alert circuit (&lt;10 µA).</figcaption></figure>
         <p class="stack">NI Multisim, Autodesk EAGLE, TLC555, Analog Circuit Design</p>
       </span>
     </button>
