@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Chirag Vinayak — Electronics &amp; Software</title>
+<title>Chirag Vinayak — Electronics, Machine Learning &amp; Analytics</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -169,6 +169,22 @@ h3{font-size:18.5px;font-weight:600}
 .arr{display:inline-block;transition:transform .2s}
 .det{display:none}
 
+/* CreditIQ: measured review-policy comparison */
+.ciq-visual{width:min(100%,340px);padding:18px 20px;position:relative;z-index:1;background:var(--card);border:1px solid var(--line);border-radius:14px;color:var(--ink)}
+.ciq-visual-label{display:block;font:500 11.5px "IBM Plex Mono",monospace;color:var(--mute);margin-bottom:12px}
+.ciq-result{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+.ciq-result strong{display:block;font:700 clamp(21px,3vw,29px) "Bricolage Grotesque",sans-serif;line-height:1.12;color:var(--acc-work)}
+.ciq-result small{display:block;font-size:12px;color:var(--mute);margin-top:4px;line-height:1.35}
+.ciq-row{display:flex;justify-content:space-between;gap:8px;font-size:12px;color:var(--mute);margin:8px 0 4px}
+.ciq-row b{color:var(--ink);font-variant-numeric:tabular-nums}
+.ciq-track{height:9px;background:var(--panel);border-radius:999px;overflow:hidden}
+.ciq-track i{display:block;height:100%;background:var(--acc);border-radius:999px}
+.ciq-track.optimized i{background:var(--acc-work)}
+.ciq-foot{font-size:11px;color:var(--mute);margin-top:10px}
+.ciq-links{display:flex;flex-wrap:wrap;gap:10px;margin:16px 0}
+.ciq-links a{display:inline-flex;align-items:center;justify-content:center}
+.ciq-disclaimer{font-size:13.5px;color:var(--mute);border-left:3px solid var(--acc-work);padding-left:12px}
+
 /* Inline SVGs */
 svg .ln{fill:none;stroke:var(--acc);stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
 svg .mt{fill:none;stroke:var(--mute);stroke-width:1.2}
@@ -272,7 +288,7 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
   <div>
     <span class="eyebrow">ENC @ Thapar Institute · 2027</span>
     <h1>I build systems that sense, decide and report back.</h1>
-    <p class="lead">Final-year <strong>Electronics &amp; Computer Engineering</strong> student working across low-power analog circuits, embedded sensing, computer vision pipelines, and data dashboards.</p>
+    <p class="lead">Final-year <strong>Electronics &amp; Computer Engineering</strong> student working across low-power analog circuits, embedded sensing, computer vision, machine learning, and data analytics.</p>
     <div class="btns">
       <a class="btn" href="#projects">Explore projects</a>
       <button class="btn alt" id="copy">Copy my email</button>
@@ -387,10 +403,10 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
 
 <section id="projects">
   <h2>Selected Projects</h2>
-  <p class="sec-sub">Click any project to inspect the full architecture, hardware pivots, metrics, and diagrams.</p>
+  <p class="sec-sub">Click a project to explore its architecture, methodology, measured results, and available demos.</p>
   <div class="chips-row">
     <div class="chips" role="group" aria-label="Filter projects">
-      <button aria-pressed="true" data-f="all">All (4)</button>
+      <button aria-pressed="true" data-f="all">All (5)</button>
       <button aria-pressed="false" data-f="hardware">Hardware &amp; Embedded</button>
       <button aria-pressed="false" data-f="software">Software &amp; Vision</button>
       <button aria-pressed="false" data-f="data">Data &amp; Analytics</button>
@@ -399,7 +415,61 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
   </div>
 
   <div class="grid">
-    <!-- 1. FEATURED FULL-WIDTH CARD -->
+    <!-- CREDITIQ · FEATURED ANALYTICS PROJECT -->
+    <button class="tile featured rv" data-t="data software" data-skills="python pandas sql machine learning scikit-learn random forest xgboost shap explainable ai streamlit analytics dashboard risk analytics" aria-label="CreditIQ credit default risk assessment — read case study">
+      <div class="vis">
+        <div class="ciq-visual" role="img" aria-label="Held-out Random Forest ROC-AUC 0.785 and 25.0% lower simulated error cost. Default recall rises from 37.7% at the standard cutoff to 73.3% at the validation-selected cutoff.">
+          <span class="ciq-visual-label">HELD-OUT MODEL RESULTS</span>
+          <div class="ciq-result">
+            <div><strong>0.785</strong><small>ROC-AUC</small></div>
+            <div><strong>25.0%</strong><small>Lower simulated error cost</small></div>
+          </div>
+          <div class="ciq-row"><span>Default recall · standard cutoff</span><b>37.7%</b></div>
+          <div class="ciq-track"><i style="width:37.71%"></i></div>
+          <div class="ciq-row"><span>Default recall · optimized cutoff</span><b>73.3%</b></div>
+          <div class="ciq-track optimized"><i style="width:73.30%"></i></div>
+          <div class="ciq-foot">5,998 test customers · historical research</div>
+        </div>
+      </div>
+      <div class="tx">
+        <div class="tile-meta">
+          <span class="cat-badge">Featured · Machine Learning &amp; Analytics</span>
+          <span class="yr">2026</span>
+        </div>
+        <h3>CreditIQ — Explainable credit default risk assessment</h3>
+        <p class="desc">End-to-end ML pipeline using 30,000 historical credit-card records and 29 financial predictors. A deployed risk analytics dashboard compares models, explains predictions, and simulates the cost of review decisions.</p>
+        <div class="pill-row">
+          <span class="mini-pill">Python</span>
+          <span class="mini-pill">Scikit-learn</span>
+          <span class="mini-pill">XGBoost</span>
+          <span class="mini-pill">SQL</span>
+          <span class="mini-pill">SHAP</span>
+          <span class="mini-pill">Streamlit</span>
+        </div>
+        <span class="go">Read case study &amp; launch live demo <span class="arr">→</span></span>
+      </div>
+      <template class="det">
+        <h3>CreditIQ — Explainable credit default risk assessment</h3>
+        <p>Predicts next-month default risk for existing credit-card customers using the UCI Default of Credit Card Clients dataset. The project combines predictive modeling, explainable AI, and business-oriented risk analysis in a reproducible research pipeline.</p>
+        <div class="ciq-links">
+          <a class="btn" href="https://creditiq-3z2scbhhg4elnn3hwtx5yf.streamlit.app/" target="_blank" rel="noopener noreferrer">Launch live dashboard ↗</a>
+          <a class="btn alt" href="https://github.com/chirag-23-23/CreditIQ" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a>
+        </div>
+        <ul>
+          <li><b>Data engineering:</b> 30,000 customer records, 19 original financial fields and 10 derived predictors, including credit utilization and repayment delinquency. Identical financial profiles were grouped across train, validation and test splits to reduce leakage.</li>
+          <li><b>Model development:</b> Compared Logistic Regression, Decision Tree, Random Forest and XGBoost using grouped cross-validation and probability calibration. Random Forest was selected on validation ROC-AUC (0.7841) and achieved <b>0.7848 ROC-AUC</b> on the independent test set.</li>
+          <li><b>Business decision simulation:</b> A validation-selected review threshold of approximately 15.08% raised held-out default recall from 37.7% to <b>73.3%</b>, identifying 972 of 1,326 defaults. Simulated misclassification cost fell from 4,375 to 3,281 units (25.0%) under an explicit 5:1 missed-default-to-unnecessary-review cost assumption. Precision was 39.2%, and 41.4% of customers were flagged.</li>
+          <li><b>Explainability &amp; analytics:</b> Global and individual SHAP explanations for the model, subgroup performance analysis, five SQL queries, and CSV exports with Power BI import instructions.</li>
+          <li><b>Deployment:</b> Interactive Streamlit research dashboard with portfolio segmentation, model benchmarking, explainability, cost sensitivity and CSV batch scoring.</li>
+        </ul>
+        <figure><img src="https://raw.githubusercontent.com/chirag-23-23/CreditIQ/main/reports/figures/model_comparison.png" alt="CreditIQ held-out ROC and precision-recall curves comparing four classifiers and the prior baseline." loading="lazy"><figcaption>Held-out classifier comparison using actual experimental results.</figcaption></figure>
+        <figure><img src="https://raw.githubusercontent.com/chirag-23-23/CreditIQ/main/reports/figures/cost_comparison.png" alt="CreditIQ simulated classification cost by review policy." loading="lazy"><figcaption>Retrospective policy comparison in abstract cost units; not actual financial savings.</figcaption></figure>
+        <p class="ciq-disclaimer">Educational research using Taiwanese credit-card data from 2005. The model is not validated for modern lending decisions; a review flag is not a credit eligibility determination.</p>
+        <p class="stack">Python, Pandas, NumPy, Scikit-learn, XGBoost, SHAP, SQL (SQLite), Streamlit, Power BI-ready CSVs</p>
+      </template>
+    </button>
+
+    <!-- FEATURED CAPSTONE -->
     <button class="tile featured rv" data-t="hardware software" data-skills="python django rest framework sqlite yolov9 cct ocr rf-detr esp32-cam android">
       <div class="vis">
         <svg viewBox="0 0 200 150" aria-hidden="true">
@@ -621,6 +691,12 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
       <button class="sk-pill" data-sk="power bi">Power BI</button>
       <button class="sk-pill" data-sk="excel">Excel / Sheets</button>
       <button class="sk-pill" data-sk="dashboard">Dashboards</button>
+      <button class="sk-pill" data-sk="machine learning">Machine Learning</button>
+      <button class="sk-pill" data-sk="scikit-learn">Scikit-learn</button>
+      <button class="sk-pill" data-sk="xgboost">XGBoost</button>
+      <button class="sk-pill" data-sk="shap">SHAP / Explainable AI</button>
+      <button class="sk-pill" data-sk="streamlit">Streamlit</button>
+      <button class="sk-pill" data-sk="risk analytics">Risk Analytics</button>
     </dd>
   </dl>
 </section>
