@@ -308,7 +308,7 @@ h2{font-size:clamp(29px,3.8vw,39px);letter-spacing:-.025em}
 .resume-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
 .job{padding-bottom:23px}
 .job-btn h3{font-size:21px}
-.tile:not(.featured){grid-column:span 6}
+.tile:not(.featured){grid-column:span 4}
 .pipeline{display:flex;align-items:center;gap:5px;justify-content:center;min-height:138px;position:relative;z-index:1;font:500 12px "IBM Plex Mono",monospace}
 .pipeline span{padding:10px 8px;border:1px solid var(--acc);color:var(--acc);background:var(--card);border-radius:6px}
 .pipeline i{color:var(--mute);font-style:normal}
@@ -325,7 +325,7 @@ h2{font-size:clamp(29px,3.8vw,39px);letter-spacing:-.025em}
 .reveal-ready .rv.in{opacity:1;transform:none}
 .reveal-ready .tile.in:hover{transform:translateY(-4px)}
 .reveal-ready .tile.in.dim{opacity:.25;transform:none}
-@media(max-width:980px){.bar{flex-wrap:wrap;gap:10px} #section-nav{order:3;width:100%;overflow-x:auto;display:flex;padding:2px 0;gap:16px} .bar .brand{margin-right:auto} .js #menu{display:block} .js #section-nav:not(.open){display:none} .hero{gap:26px;grid-template-columns:minmax(0,1fr) 185px} .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:980px){.tile:not(.featured){grid-column:span 6}.bar{flex-wrap:wrap;gap:10px} #section-nav{order:3;width:100%;overflow-x:auto;display:flex;padding:2px 0;gap:16px} .bar .brand{margin-right:auto} .js #menu{display:block} .js #section-nav:not(.open){display:none} .hero{gap:26px;grid-template-columns:minmax(0,1fr) 185px} .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){section{padding:49px 20px}section#top{padding-top:36px;padding-bottom:40px}.hero{grid-template-columns:1fr;gap:23px}.me{width:130px;order:-1;aspect-ratio:1}.facts>div{padding:14px}.resume-grid{grid-template-columns:1fr}.resume-card{padding:20px}.tile:not(.featured){grid-column:span 12}.cert-grid{grid-template-columns:1fr}.pipeline span{padding:8px 5px}.bar{padding:10px 20px}.btns{gap:8px}.btn{padding:9px 14px}.job-btn h3{font-size:18px}.lead{font-size:17px}}
 @media(prefers-reduced-motion:reduce){.reveal-ready .rv:not(.in){opacity:1;transform:none}.reveal-ready .rv{transition:none!important}}
 </style>
@@ -465,7 +465,7 @@ h2{font-size:clamp(29px,3.8vw,39px);letter-spacing:-.025em}
   <p class="sec-sub">Click a project to explore its architecture, methodology, measured results, and available demos.</p>
   <div class="chips-row">
     <div class="chips" role="group" aria-label="Filter projects">
-      <button aria-pressed="true" data-f="all">All (6)</button>
+      <button aria-pressed="true" data-f="all">All (5)</button>
       <button aria-pressed="false" data-f="hardware">Hardware &amp; Embedded</button>
       <button aria-pressed="false" data-f="software">Software &amp; Vision</button>
       <button aria-pressed="false" data-f="data">Data &amp; Analytics</button>
@@ -686,11 +686,7 @@ h2{font-size:clamp(29px,3.8vw,39px);letter-spacing:-.025em}
         <p class="stack">NI Multisim, Autodesk EAGLE, TLC555, Analog Circuit Design</p>
       </template>
     </button>
-    <button class="tile rv" data-t="hardware software" data-skills="verilog rv32i digital design icarus verilog gtkwave computer architecture">
-      <div class="vis"><div class="pipeline" aria-hidden="true"><span>IF</span><i>→</i><span>ID</span><i>→</i><span>EX</span><i>→</i><span>MEM</span><i>→</i><span>WB</span></div></div>
-      <div class="tx"><div class="tile-meta"><span class="cat-badge">Digital Design</span></div><h3>5-stage pipelined RV32I processor</h3><p class="desc">Verilog implementation of a subset of the RV32I instruction set, with forwarding, load-use hazard stalls and control-flow flushing.</p><div class="pill-row"><span class="mini-pill">Verilog</span><span class="mini-pill">Icarus Verilog</span><span class="mini-pill">GTKWave</span></div><span class="go">Read case study &amp; GitHub <span class="arr">→</span></span></div>
-      <template class="det"><h3>5-stage pipelined RV32I processor</h3><p>Implemented an educational five-stage pipeline (IF, ID, EX, MEM, WB) in Verilog supporting a subset of RV32I instructions.</p><div class="ciq-links"><a class="btn alt" href="https://github.com/chirag-23-23/RV32I-Pipeline-CPU" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></div><ul><li>Implemented EX/MEM and MEM/WB forwarding, load-use hazard stalls, and branch/JAL pipeline flushes.</li><li>Verified directed cases with a self-checking testbench in Icarus Verilog.</li></ul><p class="stack">Verilog, Icarus Verilog, GTKWave</p></template>
-    </button>
+
   </div>
   <details class="bench rv"><summary>Interactive engineering demo · Signal bench</summary>  <div class="scope">
     <div class="scope-head">
@@ -763,7 +759,7 @@ h2{font-size:clamp(29px,3.8vw,39px);letter-spacing:-.025em}
       <button class="sk-pill" data-sk="analog">Analog Circuits</button>
       <button class="sk-pill" data-sk="multisim">NI Multisim</button>
       <button class="sk-pill" data-sk="eagle">Autodesk EAGLE</button>
-      <button class="sk-pill" data-sk="sensors">Sensors &amp; IoT</button><button class="sk-pill" data-sk="verilog">Verilog / RV32I</button>
+      <button class="sk-pill" data-sk="sensors">Sensors &amp; IoT</button>
     </dd>
     <dt>Software &amp; Vision</dt>
     <dd>
