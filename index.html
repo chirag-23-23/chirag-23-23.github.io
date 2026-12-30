@@ -3,7 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Chirag Vinayak — Electronics, Machine Learning &amp; Analytics</title>
+<title>Chirag Vinayak | Analytics, Operations &amp; Engineering Portfolio</title>
+<meta name="description" content="Final-year engineering student at Thapar Institute. Explore projects in data analytics, machine learning, business operations and engineering, along with professional experience and resumes.">
+<link rel="canonical" href="https://chirag-23-23.github.io/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://chirag-23-23.github.io/">
+<meta property="og:title" content="Chirag Vinayak | Analytics, Operations &amp; Engineering Portfolio">
+<meta property="og:description" content="Final-year engineering student at Thapar Institute. Explore projects in data analytics, machine learning, business operations and engineering, along with professional experience and resumes.">
+<meta property="og:image" content="https://chirag-23-23.github.io/assets/social-preview.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Chirag Vinayak — Analytics, Operations and Engineering">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Chirag Vinayak | Analytics, Operations &amp; Engineering Portfolio">
+<meta name="twitter:description" content="Final-year engineering student at Thapar Institute. Explore projects in data analytics, machine learning, business operations and engineering, along with professional experience and resumes.">
+<meta name="twitter:image" content="https://chirag-23-23.github.io/assets/social-preview.png">
+<meta name="theme-color" content="#142c41">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Chirag Vinayak","url":"https://chirag-23-23.github.io/","image":"https://chirag-23-23.github.io/images/profile.jpg","description":"Final-year engineering student at Thapar Institute. Explore projects in data analytics, machine learning, business operations and engineering, along with professional experience and resumes.","affiliation":{"@type":"CollegeOrUniversity","name":"Thapar Institute of Engineering and Technology"},"sameAs":["https://github.com/chirag-23-23","https://www.linkedin.com/in/chirag-vinayak-b3b576317"],"knowsAbout":["Data analytics","Machine learning","Business operations","Engineering"]}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
@@ -266,13 +283,59 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
   *{transition:none!important;animation:none!important}
   .rv{opacity:1;transform:none}
 }
+
+/* Portfolio refresh: calm slate and teal, adaptive layout, progressive entrance motion */
+:root{--acc:#176c78;--acc-soft:rgba(23,108,120,.09);--bg:#f5f7f8;--ink:#142c41;--mute:#536577;--line:#d9e1e6;--panel:#e8eef0;--band-work:#edf2f4;--band-cert:#eff4f3;--band-skills:#edf2f4;--band-contact:#eaf0f2}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--acc:#78d4ce;--acc-soft:rgba(120,212,206,.12);--bg:#101c27;--ink:#edf4f6;--mute:#a8bac5;--line:#30434f;--panel:#172a36;--card:#152531;--band-work:#14242f;--band-cert:#142826;--band-skills:#172633;--band-contact:#152731}}
+:root[data-theme="dark"]{--acc:#78d4ce;--acc-soft:rgba(120,212,206,.12);--bg:#101c27;--ink:#edf4f6;--mute:#a8bac5;--line:#30434f;--panel:#172a36;--card:#152531;--band-work:#14242f;--band-cert:#142826;--band-skills:#172633;--band-contact:#152731}
+.bar,section{max-width:1160px} .bar{gap:18px} nav{gap:16px} nav a{white-space:nowrap}
+section{padding:70px 28px;isolation:isolate} section#top{padding-top:76px;padding-bottom:56px}
+.hero{grid-template-columns:minmax(0,1fr) 230px;gap:34px 56px}
+h1{font-size:clamp(38px,5.3vw,66px);letter-spacing:-.045em;line-height:1.06;max-width:850px}
+h2{font-size:clamp(29px,3.8vw,39px);letter-spacing:-.025em}
+.lead{font-size:19px;line-height:1.65;max-width:760px}
+.me{border-radius:24px;aspect-ratio:4/5;padding:5px;box-shadow:0 15px 40px -25px #09263a}
+.me img{border-radius:19px}
+.facts{gap:12px;grid-template-columns:repeat(4,minmax(0,1fr));border:0;padding:0;margin:5px 0 0}
+.facts>div{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:19px 18px;box-shadow:0 8px 25px -25px var(--ink)}
+.facts b{font-size:clamp(25px,3vw,34px);letter-spacing:-.025em}
+.facts span{display:block;margin-top:6px;line-height:1.35}
+.resume-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.resume-card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:12px;box-shadow:0 12px 35px -29px var(--ink)}
+.resume-kicker{font:500 12px "IBM Plex Mono",monospace;color:var(--acc);letter-spacing:.06em}
+.resume-card h3{font-size:25px}
+.resume-card p{color:var(--mute);margin:0;flex:1}
+.resume-actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
+.job{padding-bottom:23px}
+.job-btn h3{font-size:21px}
+.tile:not(.featured){grid-column:span 6}
+.pipeline{display:flex;align-items:center;gap:5px;justify-content:center;min-height:138px;position:relative;z-index:1;font:500 12px "IBM Plex Mono",monospace}
+.pipeline span{padding:10px 8px;border:1px solid var(--acc);color:var(--acc);background:var(--card);border-radius:6px}
+.pipeline i{color:var(--mute);font-style:normal}
+.cert-link{display:inline-block;color:var(--acc);font-weight:600;font-size:14px;margin-top:auto;padding-top:10px;text-decoration:none}
+.cert-link:hover{text-decoration:underline}
+.ops-pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 10px;font-size:13px;margin:2px 3px 2px 0;background:var(--card)}
+.bench{margin:25px 0 0;border:1px solid var(--line);background:var(--card);border-radius:12px;padding:14px 18px}
+.bench summary{cursor:pointer;color:var(--mute);font-weight:500}
+.bench .scope{margin:12px 0 0}
+#menu{display:none;border:1px solid var(--line);border-radius:8px;padding:6px 10px;background:var(--card);color:var(--ink);font:inherit;font-size:14px;cursor:pointer}
+.rv{opacity:1;transform:none}
+.reveal-ready .rv:not(.in):not(:focus-within){opacity:0;transform:translateY(24px)}
+.reveal-ready .rv{transition:opacity .68s cubic-bezier(.22,.61,.36,1),transform .68s cubic-bezier(.22,.61,.36,1);transition-delay:var(--delay,0ms)}
+.reveal-ready .rv.in{opacity:1;transform:none}
+.reveal-ready .tile.in:hover{transform:translateY(-4px)}
+.reveal-ready .tile.in.dim{opacity:.25;transform:none}
+@media(max-width:980px){.bar{flex-wrap:wrap;gap:10px} #section-nav{order:3;width:100%;overflow-x:auto;display:flex;padding:2px 0;gap:16px} .bar .brand{margin-right:auto} .js #menu{display:block} .js #section-nav:not(.open){display:none} .hero{gap:26px;grid-template-columns:minmax(0,1fr) 185px} .facts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){section{padding:49px 20px}section#top{padding-top:36px;padding-bottom:40px}.hero{grid-template-columns:1fr;gap:23px}.me{width:130px;order:-1;aspect-ratio:1}.facts>div{padding:14px}.resume-grid{grid-template-columns:1fr}.resume-card{padding:20px}.tile:not(.featured){grid-column:span 12}.cert-grid{grid-template-columns:1fr}.pipeline span{padding:8px 5px}.bar{padding:10px 20px}.btns{gap:8px}.btn{padding:9px 14px}.job-btn h3{font-size:18px}.lead{font-size:17px}}
+@media(prefers-reduced-motion:reduce){.reveal-ready .rv:not(.in){opacity:1;transform:none}.reveal-ready .rv{transition:none!important}}
 </style>
 </head>
 <body>
 <div id="prog"></div>
 <header><div class="bar">
   <a href="#top" class="brand"><span class="status-dot" aria-hidden="true"></span>Chirag Vinayak</a>
-  <nav aria-label="Sections">
+  <nav id="section-nav" aria-label="Sections">
+    <a href="#resumes">Resumes</a>
     <a href="#work">Experience</a>
     <a href="#projects">Projects</a>
     <a href="#certifications">Certifications</a>
@@ -280,6 +343,7 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
   </nav>
+  <button id="menu" aria-label="Toggle navigation" aria-controls="section-nav" aria-expanded="false">Menu</button>
   <button id="theme" aria-label="Switch between light and dark theme" title="Toggle theme">◐</button>
 </div></header>
 
@@ -287,10 +351,11 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
 <section id="top" class="hero">
   <div>
     <span class="eyebrow">ENC @ Thapar Institute · 2027</span>
-    <h1>I build systems that sense, decide and report back.</h1>
-    <p class="lead">Final-year <strong>Electronics &amp; Computer Engineering</strong> student working across low-power analog circuits, embedded sensing, computer vision, machine learning, and data analytics.</p>
+    <h1>Turning data into decisions and plans into results.</h1>
+    <p class="lead">Final-year <strong>Electronics and Computer Engineering</strong> student with hands-on experience in data analytics, machine learning, business operations and engineering. I enjoy solving complex problems through analytical thinking, structured execution and technology.</p>
     <div class="btns">
-      <a class="btn" href="#projects">Explore projects</a>
+      <a class="btn" href="#resumes">View resumes</a>
+      <a class="btn alt" href="#projects">Explore projects</a>
       <button class="btn alt" id="copy">Copy my email</button>
       <a class="btn alt" href="https://github.com/chirag-23-23" target="_blank" rel="noopener">GitHub ↗</a>
     </div>
@@ -299,30 +364,24 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
     <img src="images/profile.jpg" alt="Portrait of Chirag Vinayak">
   </div>
 
-  <div class="scope">
-    <div class="scope-head">
-      <div class="scope-title">
-        <span>SIGNAL BENCH</span>
-        <span class="scope-readout" id="freq-out">f = 2.00 Hz</span>
-      </div>
-      <div class="scope-ctrl" role="group" aria-label="Waveform selector">
-        <button data-w="sine" aria-pressed="true">Sine</button>
-        <button data-w="square" aria-pressed="false">Square</button>
-        <button data-w="tri" aria-pressed="false">Triangle</button>
-        <button id="pause-wave" aria-pressed="false">Pause</button>
-      </div>
-    </div>
-    <canvas id="wave" aria-label="Interactive waveform display"></canvas>
-  </div>
+
 
   <div class="facts">
     <div><b>8.41</b><span>CGPA · B.Tech ENC</span></div>
-    <div><b>&lt;10 µA</b><span>Coin-cell analog design</span></div>
-    <div><b>1.68 s</b><span>Gate decision latency</span></div>
-    <div><b>6+</b><span>Verified certifications</span></div>
+    <div><b>30,000</b><span>CreditIQ records analyzed</span></div>
+    <div><b>25.0%</b><span>Lower simulated error cost · CreditIQ</span></div>
+    <div><b>₹2.5 lakh</b><span>Annual budget managed · SPICMACAY</span></div>
   </div>
 </section>
 
+<section id="resumes">
+  <h2>Resumes</h2>
+  <p class="sec-sub">Choose the version most relevant to the role.</p>
+  <div class="resume-grid">
+    <article class="resume-card rv"><span class="resume-kicker">DATA &amp; ANALYTICS</span><h3>Analytics &amp; Machine Learning</h3><p>Python, SQL, Power BI, predictive modeling, risk analysis and dashboards.</p><div class="resume-actions"><a class="btn" href="assets/resumes/Chirag_Vinayak_Analytics_Resume.pdf" target="_blank" rel="noopener">View PDF ↗</a><a class="btn alt" href="assets/resumes/Chirag_Vinayak_Analytics_Resume.pdf" download>Download</a></div></article>
+    <article class="resume-card rv"><span class="resume-kicker">BUSINESS &amp; OPERATIONS</span><h3>Operations &amp; Business Analytics</h3><p>Stakeholder coordination, budget management, process execution and reporting.</p><div class="resume-actions"><a class="btn" href="assets/resumes/Chirag_Vinayak_Operations_Resume.pdf" target="_blank" rel="noopener">View PDF ↗</a><a class="btn alt" href="assets/resumes/Chirag_Vinayak_Operations_Resume.pdf" download>Download</a></div></article>
+  </div>
+</section>
 <section id="work">
   <h2>Experience</h2>
   <p class="sec-sub">Click any role to expand key responsibilities and outcomes.</p>
@@ -330,14 +389,14 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
     <div class="job rv">
       <button class="job-btn" aria-expanded="false">
         <div>
-          <h3>RF Design Intern · Semiconductor Laboratory (SCL)</h3>
+          <h3>Analog/RF Design Intern · Semiconductor Laboratory (SCL)</h3>
           <p class="when">Jun 2026 – Jul 2026 · Mohali</p>
         </div>
         <span class="job-tog">+</span>
       </button>
-      <p class="job-summary">Completed structured multi-condition verification checks under institutional quality standards.</p>
+      <p class="job-summary">Worked on CMOS analog circuit design, simulation and verification in Cadence Virtuoso.</p>
       <div class="job-more"><div><ul>
-        <li>Maintained auditable technical records and verification documentation aligned with institutional quality guidelines.</li>
+        <li>Performed DC, AC and transient simulations to assess circuit behavior across conditions.</li><li>Worked through schematic-to-layout verification, including DRC, LVS and parasitic extraction (PEX).</li><li>Maintained auditable technical records and verification documentation aligned with institutional quality guidelines.</li>
       </ul></div></div>
     </div>
 
@@ -351,8 +410,8 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
       </button>
       <p class="job-summary">Coordinated outreach, follow-ups, and proposal tracking across 15–20 regional colleges and hotels.</p>
       <div class="job-more"><div><ul>
-        <li>Kept operational trackers current across active regional college and hotel leads.</li>
-        <li>Reviewed longitudinal logs in Excel and Power BI to flag anomalies, diagnose process gaps, and support stakeholder reviews.</li>
+        <li>Maintained outreach pipelines, requirement tracking and proposal follow-ups across regional college and hotel leads.</li>
+        <li>Reviewed 60+ days of longitudinal field logs in Excel and Power BI to flag anomalies and support deployment and stakeholder reviews.</li>
       </ul></div></div>
     </div>
 
@@ -378,10 +437,10 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
         </div>
         <span class="job-tog">+</span>
       </button>
-      <p class="job-summary">Performed BOM cost-variance reviews (~15% unit cost savings) and simulated a 3 V coin-cell temperature alert circuit.</p>
+      <p class="job-summary">Performed supplier BOM cost-variance reviews (~15% unit cost savings) and designed and simulated a 3 V coin-cell temperature alert circuit.</p>
       <div class="job-more"><div><ul>
         <li>Studied DFMEA and Standard Operating Procedures (SOPs).</li>
-        <li>Simulated the &lt;10 µA temperature alert circuit in NI Multisim.</li>
+        <li>Evaluated component selection and threshold behavior in NI Multisim; maintained structured technical documentation.</li>
       </ul></div></div>
     </div>
 
@@ -406,7 +465,7 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
   <p class="sec-sub">Click a project to explore its architecture, methodology, measured results, and available demos.</p>
   <div class="chips-row">
     <div class="chips" role="group" aria-label="Filter projects">
-      <button aria-pressed="true" data-f="all">All (5)</button>
+      <button aria-pressed="true" data-f="all">All (6)</button>
       <button aria-pressed="false" data-f="hardware">Hardware &amp; Embedded</button>
       <button aria-pressed="false" data-f="software">Software &amp; Vision</button>
       <button aria-pressed="false" data-f="data">Data &amp; Analytics</button>
@@ -498,12 +557,13 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
           <span class="mini-pill">Django REST</span>
           <span class="mini-pill">YOLOv9-S</span>
           <span class="mini-pill">RF-DETR</span>
-          <span class="mini-pill">1.68 s latency</span>
+          <span class="mini-pill">1.68 s estimated latency</span>
         </div>
         <span class="go">Read case study <span class="arr">→</span></span>
       </div>
-      <span class="det">
+      <template class="det">
         <h3>Smart parking and vehicle access system</h3>
+        <div class="ciq-links"><a class="btn alt" href="https://github.com/chirag-23-23/Parking-System" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></div>
         <p>A low-cost campus access and parking platform linking two identical ESP32-CAM (OV2640) edge units over Wi-Fi to a central server running plate recognition, occupancy detection, a role-based Django web portal, and an Android app.</p>
         <p>An earlier iteration using a custom gate PCB, Raspberry Pi, and extra sensors suffered from heating and scalability issues during evaluation. Moving all heavy inference to the server let identical, low-power ESP32-CAM nodes (~₹4,900 base cost for two units) handle capture and upload cleanly while allowing new gates or zones to be added by replicating the same node.</p>
         <ul>
@@ -519,7 +579,7 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
         <figure><img src="images/parking-mobile-driver.jpg" alt="Android mobile application screens for drivers." loading="lazy"><figcaption>Driver mobile app: sign-in, vehicle access status, live lot details, and navigation.</figcaption></figure>
         <figure><img src="images/parking-mobile-admin.jpg" alt="Android mobile application screens for administrators." loading="lazy"><figcaption>Admin mobile app: dashboard, pass approvals, camera-based lot counting, and vehicle registry.</figcaption></figure>
         <p class="stack">Python, Django REST Framework, SQLite, YOLOv9-S (fast-alpr), CCT OCR, RF-DETR, ESP32-CAM (OV2640), Android</p>
-      </span>
+      </template>
     </button>
 
     <!-- 2. GEOTHERMAL -->
@@ -547,13 +607,13 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
         </div>
         <span class="go">Read details <span class="arr">→</span></span>
       </div>
-      <span class="det">
+      <template class="det">
         <h3>Geothermal heating and cooling sensing system</h3>
         <p>A subsurface thermal sensing and analytics pipeline built around an <b>ESP32</b> microcontroller, <b>MAX31865</b> RTD-to-digital converters, and <b>PT100</b> temperature probes to measure ground temperature across multiple depths over time.</p>
         <p>Tracked 60+ days of longitudinal multi-depth field logs across <b>Excel</b>, <b>Power BI</b>, and <b>Python (Pandas)</b> to flag sensor anomalies, evaluate seasonal heat-exchange potential, and support commercial proposals for 15–20 regional colleges and hotels.</p>
         <figure><img src="images/geothermx-data-acquisition.jpg" alt="GeoThermX multi-depth ESP32 and PT100 subsurface temperature sensing hardware setup." loading="lazy"><figcaption>Multi-depth subsurface temperature sensing setup using ESP32, MAX31865, and PT100 probes.</figcaption></figure>
         <p class="stack">ESP32, MAX31865, PT100 Sensors, Python (Pandas), Power BI, Excel</p>
-      </span>
+      </template>
     </button>
 
     <!-- 3. NIFTY 50 -->
@@ -583,14 +643,14 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
         </div>
         <span class="go">Read details <span class="arr">→</span></span>
       </div>
-      <span class="det">
+      <template class="det">
         <h3>NIFTY 50 market analytics dashboard</h3>
         <p>An interactive market intelligence dashboard analyzing constituent stock performance, rolling volatility, returns, and sector-level trends across the NIFTY 50 index.</p>
         <p>Built data-cleaning and aggregation pipelines in <b>Python (Pandas)</b> and <b>SQL</b> feeding interactive <b>Power BI</b> visuals (DAX &amp; Power Query) for quick side-by-side equity screening and variance analysis.</p>
         <figure><img src="images/nifty50-price-ma.jpg" alt="NIFTY 50 price and moving averages chart." loading="lazy"><figcaption>NIFTY 50 price trend and moving averages analysis.</figcaption></figure>
         <figure><img src="images/nifty50-volume-drawdown.jpg" alt="NIFTY 50 trading volume and drawdown chart." loading="lazy"><figcaption>Trading volume and drawdown profiling across the index.</figcaption></figure>
         <p class="stack">Python (Pandas), SQL (MySQL), Power BI (DAX, Power Query), Excel</p>
-      </span>
+      </template>
     </button>
 
     <!-- 4. ULTRA-LOW-POWER TEMP ALERT -->
@@ -600,7 +660,7 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
           <circle class="mt" cx="62" cy="76" r="30"/>
           <text x="62" y="79">3 V</text>
           <path class="ln dr" d="M104 76h18l8-28 10 56 8-28h28"/>
-          <text x="140" y="34">under 10 µA</text>
+          <text x="140" y="34">low power</text>
         </svg>
       </div>
       <div class="tx">
@@ -609,54 +669,81 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
           <span class="yr">2025</span>
         </div>
         <h3>Ultra-low-power temperature alert and battery monitor</h3>
-        <p class="desc">Montra Electric R&amp;D internship circuit running on a 3 V coin cell under 10 µA average current without a microcontroller.</p>
+        <p class="desc">Montra Electric R&amp;D internship circuit designed for low-power operation on a 3 V coin cell without a microcontroller.</p>
         <div class="pill-row">
           <span class="mini-pill">NI Multisim</span>
           <span class="mini-pill">TLC555</span>
-          <span class="mini-pill">&lt;10 µA</span>
+          <span class="mini-pill">3 V coin cell</span>
         </div>
         <span class="go">Read details <span class="arr">→</span></span>
       </div>
-      <span class="det">
+      <template class="det">
         <h3>Ultra-low-power temperature alert and battery monitor</h3>
-        <p>Designed and simulated during my R&amp;D internship at <b>Montra Electric Truck</b> (Manesar). Built around discrete transistors, a <b>TLC555</b> timer, and passive components powered by a <b>3 V coin cell</b>—achieving <b>under 10 µA average current</b> with no microcontroller.</p>
+        <div class="ciq-links"><a class="btn alt" href="https://github.com/chirag-23-23/tempsensor" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></div>
+        <p>Designed and simulated during my R&amp;D internship at <b>Montra Electric Truck</b> (Manesar). Built around discrete transistors, a <b>TLC555</b> timer, and passive components powered by a <b>3 V coin cell</b>—designed for low-current operation with no microcontroller.</p>
         <p>Validated threshold detection and low-current operation in <b>NI Multisim</b> alongside BOM cost-variance reviews (~15% unit cost savings) and DFMEA / SOP documentation studies.</p>
-        <figure><img src="images/temp-alert-multisim-schematic.jpg" alt="NI Multisim schematic of the ultra-low-power 3V coin-cell temperature alert and battery monitor circuit." loading="lazy"><figcaption>NI Multisim schematic of the TLC555 and discrete-transistor temperature alert circuit (&lt;10 µA).</figcaption></figure>
+        <figure><img src="images/temp-alert-multisim-schematic.jpg" alt="NI Multisim schematic of the ultra-low-power 3V coin-cell temperature alert and battery monitor circuit." loading="lazy"><figcaption>NI Multisim schematic of the TLC555 and discrete-transistor temperature alert circuit.</figcaption></figure>
         <p class="stack">NI Multisim, Autodesk EAGLE, TLC555, Analog Circuit Design</p>
-      </span>
+      </template>
+    </button>
+    <button class="tile rv" data-t="hardware software" data-skills="verilog rv32i digital design icarus verilog gtkwave computer architecture">
+      <div class="vis"><div class="pipeline" aria-hidden="true"><span>IF</span><i>→</i><span>ID</span><i>→</i><span>EX</span><i>→</i><span>MEM</span><i>→</i><span>WB</span></div></div>
+      <div class="tx"><div class="tile-meta"><span class="cat-badge">Digital Design</span></div><h3>5-stage pipelined RV32I processor</h3><p class="desc">Verilog implementation of a subset of the RV32I instruction set, with forwarding, load-use hazard stalls and control-flow flushing.</p><div class="pill-row"><span class="mini-pill">Verilog</span><span class="mini-pill">Icarus Verilog</span><span class="mini-pill">GTKWave</span></div><span class="go">Read case study &amp; GitHub <span class="arr">→</span></span></div>
+      <template class="det"><h3>5-stage pipelined RV32I processor</h3><p>Implemented an educational five-stage pipeline (IF, ID, EX, MEM, WB) in Verilog supporting a subset of RV32I instructions.</p><div class="ciq-links"><a class="btn alt" href="https://github.com/chirag-23-23/RV32I-Pipeline-CPU" target="_blank" rel="noopener noreferrer">View GitHub repository ↗</a></div><ul><li>Implemented EX/MEM and MEM/WB forwarding, load-use hazard stalls, and branch/JAL pipeline flushes.</li><li>Verified directed cases with a self-checking testbench in Icarus Verilog.</li></ul><p class="stack">Verilog, Icarus Verilog, GTKWave</p></template>
     </button>
   </div>
+  <details class="bench rv"><summary>Interactive engineering demo · Signal bench</summary>  <div class="scope">
+    <div class="scope-head">
+      <div class="scope-title">
+        <span>SIGNAL BENCH</span>
+        <span class="scope-readout" id="freq-out">f = 2.00 Hz</span>
+      </div>
+      <div class="scope-ctrl" role="group" aria-label="Waveform selector">
+        <button data-w="sine" aria-pressed="true">Sine</button>
+        <button data-w="square" aria-pressed="false">Square</button>
+        <button data-w="tri" aria-pressed="false">Triangle</button>
+        <button id="pause-wave" aria-pressed="false">Pause</button>
+      </div>
+    </div>
+    <canvas id="wave" aria-label="Interactive waveform display"></canvas>
+  </div></details>
 </section>
 
 <section id="certifications">
   <h2>Certifications &amp; Simulations</h2>
-  <p class="sec-sub">Verified credentials across AI fluency, automotive systems, analytics operations, and hardware prototyping.</p>
+  <p class="sec-sub">Credentials and practical job simulations. Supplied certificates can be opened below.</p>
   <div class="cert-grid">
     <article class="cert-card rv">
       <div class="cert-top"><span class="cert-issuer">Anthropic Academy</span><span class="cert-date">Nov 2026</span></div>
       <h3>AI Fluency Framework &amp; Foundations</h3>
       <p>Covered core principles for effective, responsible, and structured collaboration with large language models across real-world workflows.</p>
+      <a class="cert-link" href="assets/certificates/anthropic-foundations.jpg" target="_blank" rel="noopener">View certificate ↗</a>
     </article>
     <article class="cert-card rv">
       <div class="cert-top"><span class="cert-issuer">Anthropic Academy</span><span class="cert-date">Nov 2026</span></div>
       <h3>AI Capabilities and Limitations</h3>
       <p>Examined what modern AI systems handle reliably versus where hallucinations, reasoning gaps, and verification requirements apply.</p>
+      <a class="cert-link" href="assets/certificates/anthropic-ai-capabilities.jpg" target="_blank" rel="noopener">View certificate ↗</a>
     </article>
     <article class="cert-card rv">
       <div class="cert-top"><span class="cert-issuer">JSW MG Motor India</span><span class="cert-date">2026</span></div>
       <h3>CAEV: Connected, Autonomous &amp; Electric Vehicles</h3>
       <p>Fundamental and advanced training covering EV powertrains, connected-vehicle architectures, and autonomous sensing systems.</p>
+      <a class="cert-link" href="assets/certificates/jsw-mg-caev.jpg" target="_blank" rel="noopener">View certificate ↗</a>
     </article>
     <article class="cert-card rv">
       <div class="cert-top"><span class="cert-issuer">Goldman Sachs · Forage</span><span class="cert-date">Dec 2026</span></div>
       <h3>Operations Job Simulation</h3>
-      <p>Practiced trade settlement issue resolution, workflow exception handling, and cross-functional operational coordination.</p>
+      <p>Completed practical tasks in foundations of operations and facilitating ultra-high net worth transactions.</p>
+      <a class="cert-link" href="assets/certificates/goldman-sachs-operations.jpg" target="_blank" rel="noopener">View certificate ↗</a>
     </article>
     <article class="cert-card rv">
       <div class="cert-top"><span class="cert-issuer">EY · Forage</span><span class="cert-date">Dec 2026</span></div>
       <h3>Audit Job Simulation</h3>
       <p>Completed practical exercises in risk assessment, internal control testing, and structured accounts analysis review.</p>
+      <a class="cert-link" href="assets/certificates/ey-audit.jpg" target="_blank" rel="noopener">View certificate ↗</a>
     </article>
+    <article class="cert-card rv"><div class="cert-top"><span class="cert-issuer">Tata · Forage</span><span class="cert-date">Dec 2026</span></div><h3>GenAI Powered Data Analytics Job Simulation</h3><p>Completed exploratory data analysis, delinquency risk profiling, AI-driven collections strategy and business storytelling tasks.</p><a class="cert-link" href="assets/certificates/tata-genai-analytics.jpg" target="_blank" rel="noopener">View certificate ↗</a></article>
     <article class="cert-card rv">
       <div class="cert-top"><span class="cert-issuer">ELC · Thapar Institute</span><span class="cert-date">2025</span></div>
       <h3>PCB Design, DC Power Supply &amp; IoT Systems</h3>
@@ -669,13 +756,14 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
   <h2>Skills</h2>
   <p class="sec-sub">Click any skill to highlight matching projects above.</p>
   <dl class="sk">
+    <dt>Business &amp; Operations</dt><dd><span class="ops-pill">Stakeholder coordination</span> <span class="ops-pill">Budget management</span> <span class="ops-pill">Vendor reconciliation</span> <span class="ops-pill">SOPs &amp; execution</span> <span class="ops-pill">Proposal support</span></dd>
     <dt>Hardware &amp; Embedded</dt>
     <dd>
       <button class="sk-pill" data-sk="esp32">ESP32 / ESP32-CAM</button>
       <button class="sk-pill" data-sk="analog">Analog Circuits</button>
       <button class="sk-pill" data-sk="multisim">NI Multisim</button>
       <button class="sk-pill" data-sk="eagle">Autodesk EAGLE</button>
-      <button class="sk-pill" data-sk="sensors">Sensors &amp; IoT</button>
+      <button class="sk-pill" data-sk="sensors">Sensors &amp; IoT</button><button class="sk-pill" data-sk="verilog">Verilog / RV32I</button>
     </dd>
     <dt>Software &amp; Vision</dt>
     <dd>
@@ -752,6 +840,10 @@ footer{max-width:1040px;margin:0 auto;padding:24px 24px 44px;border-top:1px soli
 </dialog>
 
 <script>
+document.documentElement.classList.add('js');
+const menu = document.getElementById('menu'), nav = document.getElementById('section-nav');
+menu.onclick = () => {const open = nav.classList.toggle('open'); menu.setAttribute('aria-expanded',String(open));};
+nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
 // Theme toggle
 const root = document.documentElement;
 document.getElementById('theme').onclick = () => {
@@ -772,18 +864,23 @@ addEventListener('scroll', () => {
   navLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + cur));
 }, { passive: true });
 
-// Reveal observer
-const io = new IntersectionObserver(es => es.forEach(e => {
-  if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
-}), { threshold: 0.12 });
-document.querySelectorAll('.rv').forEach(el => io.observe(el));
-
+// Reveal headings, cards and content only when browser support is available.
+if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  const reveal = document.querySelectorAll('main section:not(#top) > h2, main section:not(#top) > .sec-sub, .hero > div:first-child, .hero > .me, .facts > div, .resume-card, .job, .tile, .cert-card, .sk dt, .sk dd, .edu, #contact > button, #contact > .links, .bench, .chips-row');
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}
+  }), {threshold:0.08,rootMargin:'0px 0px -24px 0px'});
+  reveal.forEach(el => {
+    el.classList.add('rv');
+    if(el.parentElement.matches('.grid,.facts,.resume-grid,.cert-grid')) el.style.setProperty('--delay', Math.min([...el.parentElement.children].indexOf(el)%4,3)*65+'ms');
+    io.observe(el);
+  });
+  document.documentElement.classList.add('reveal-ready');
+}
 // Copy email helper
 const email = 'chiragv2005@gmail.com';
 function copyMail(btn, orig) {
-  navigator.clipboard?.writeText(email);
-  btn.textContent = 'Copied!';
-  setTimeout(() => btn.textContent = orig, 1600);
+  if (!navigator.clipboard) {location.href='mailto:'+email;return;} navigator.clipboard.writeText(email).then(()=>{btn.textContent='Copied!';setTimeout(()=>btn.textContent=orig,1600);}).catch(()=>location.href='mailto:'+email);
 }
 document.getElementById('copy').onclick = e => copyMail(e.target, 'Copy my email');
 document.getElementById('mail').onclick = e => copyMail(e.target, email);
@@ -799,7 +896,7 @@ document.querySelectorAll('.job-btn').forEach(btn => {
 
 // Interactive oscilloscope
 const cv = document.getElementById('wave'), ctx = cv.getContext('2d');
-let waveType = 'sine', freq = 2, phase = 0, paused = false;
+let waveType = 'sine', freq = 2, phase = 0, paused = true;
 const freqOut = document.getElementById('freq-out');
 function drawWave() {
   const dpr = devicePixelRatio || 1, w = cv.clientWidth, h = cv.clientHeight;
@@ -821,7 +918,11 @@ function drawWave() {
   ctx.stroke();
   if (!paused) { phase += 0.04; requestAnimationFrame(drawWave); }
 }
-drawWave();
+document.getElementById('pause-wave').textContent='Play';
+document.getElementById('pause-wave').setAttribute('aria-pressed','true');
+document.querySelector('.bench').addEventListener('toggle',e=>{
+  if(e.target.open){drawWave();}else{paused=true;document.getElementById('pause-wave').textContent='Play';document.getElementById('pause-wave').setAttribute('aria-pressed','true');}
+});
 cv.onmousemove = e => {
   const r = cv.getBoundingClientRect();
   freq = 1 + ((e.clientX - r.left) / r.width) * 4;
@@ -841,7 +942,7 @@ document.getElementById('pause-wave').onclick = e => {
 
 // Animated parking slots on featured tile
 const slotEls = [...document.querySelectorAll('#slots .slot')];
-if (slotEls.length) setInterval(() => {
+if (slotEls.length && !matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(() => {
   slotEls.forEach(s => s.classList.toggle('occ', Math.random() > 0.55));
 }, 1400);
 
